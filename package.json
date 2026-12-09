@@ -22,20 +22,20 @@
     "firebase": "^13.4.0",
     "idb-keyval": "^6.3.0",
     "papaparse": "^5.7.1",
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
     "@types/d3-geo": "^3.1.1",
-    "@types/d3-selection": "^3.0.12",
+    "@types/d3-selection": "^3.0.14",
     "@types/d3-zoom": "^3.0.9",
     "@types/papaparse": "^5.5.2",
     "@types/topojson-client": "^3.1.5",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "topojson-client": "^3.1.0",
     "topojson-simplify": "^3.0.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-pwa": "^2.0.0",
     "world-atlas": "^2.0.2",
     "world-countries": "^5.1.0"
